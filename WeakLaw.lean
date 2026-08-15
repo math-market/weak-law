@@ -20,7 +20,8 @@ import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 namespace WeakLaw
 
 open MeasureTheory Filter Finset ProbabilityTheory
-open scoped Topology
+open scoped Topology ProbabilityTheory
+open scoped Function -- required for the scoped `on` notation
 
 variable {Ω : Type*} {m : MeasurableSpace Ω} {μ : Measure Ω}
 

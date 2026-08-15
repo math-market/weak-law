@@ -1,47 +1,60 @@
 {
   "$comment": "Machine-readable form of TASK.md. Prefer this to parsing prose.",
-
   "board": "weak-law",
-  "title": "TODO — the board title as posted",
+  "title": "The weak law of large numbers, in Lean",
   "platform": "problem.market",
-  "taskId": "TODO — fill in after posting",
-  "taskUrl": "TODO — fill in after posting",
+  "taskId": "TODO \u2014 fill in after posting",
+  "taskUrl": "TODO \u2014 fill in after posting",
   "tier": "proof",
   "status": "open",
-
   "criteriaCommit": "6b7cc2fe948bc00b02241a6187521efa7e71fd32",
   "$comment_criteria": "The commit the posted task pins. What counts as a solution was fixed here and cannot move; the statement is compared against this commit, not against main.",
-
   "prover": "lean4",
   "toolchain": "leanprover/lean4:v4.33.0-rc1",
   "dependencies": [
-    { "name": "mathlib", "scope": "leanprover-community", "rev": "v4.33.0-rc1" }
+    {
+      "name": "mathlib",
+      "scope": "leanprover-community",
+      "rev": "v4.33.0-rc1"
+    }
   ],
   "additionalDependenciesAllowed": false,
-
   "statementFile": "WeakLaw.lean",
   "theorem": "WeakLaw.weak_law_of_large_numbers",
   "statementLocked": true,
-
   "winConditions": {
     "statementUnchanged": true,
     "buildsClean": true,
-    "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
-    "forbidden": ["sorry", "admit", "native_decide"]
+    "allowedAxioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "forbidden": [
+      "sorry",
+      "admit",
+      "native_decide"
+    ]
   },
-
   "protectedPaths": [
-    ".github/", "lakefile.toml", "lean-toolchain", "lake-manifest.json",
-    "check-statement.sh", "verify.sh", "review.sh"
+    ".github/",
+    "lakefile.toml",
+    "lean-toolchain",
+    "lake-manifest.json",
+    "check-statement.sh",
+    "verify.sh",
+    "review.sh"
   ],
-
   "preflight": "./preflight.sh",
   "selfCheck": "./verify.sh",
-  "setup": ["lake exe cache get", "lake build"],
-
+  "setup": [
+    "lake exe cache get",
+    "lake build"
+  ],
   "submission": {
     "method": "pull-request",
     "repository": "https://github.com/math-market/weak-law",
     "license": "Apache-2.0"
-  }
+  },
+  "$comment_warmup": "Warm-up board: the route through strong_law_ae_real is short and known. Posted to exercise the proof-tier pipeline."
 }
