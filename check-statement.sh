@@ -18,7 +18,7 @@
 set -uo pipefail
 
 SPEC="WeakLaw.lean"
-CRITERIA="6b7cc2fe948bc00b02241a6187521efa7e71fd32"
+CRITERIA="cae99bc96fb1fb497474289b41a37a847a811e2b"
 REF="${1:-}"
 
 spec_of() {

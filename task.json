@@ -7,7 +7,7 @@
   "taskUrl": "TODO \u2014 fill in after posting",
   "tier": "proof",
   "status": "open",
-  "criteriaCommit": "6b7cc2fe948bc00b02241a6187521efa7e71fd32",
+  "criteriaCommit": "cae99bc96fb1fb497474289b41a37a847a811e2b",
   "$comment_criteria": "The commit the posted task pins. What counts as a solution was fixed here and cannot move; the statement is compared against this commit, not against main.",
   "prover": "lean4",
   "toolchain": "leanprover/lean4:v4.33.0-rc1",
