@@ -9,7 +9,7 @@
   "tier": "proof",
   "status": "open",
 
-  "criteriaCommit": "__CRITERIA_COMMIT__",
+  "criteriaCommit": "6b7cc2fe948bc00b02241a6187521efa7e71fd32",
   "$comment_criteria": "The commit the posted task pins. What counts as a solution was fixed here and cannot move; the statement is compared against this commit, not against main.",
 
   "prover": "lean4",
