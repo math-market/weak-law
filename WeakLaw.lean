@@ -40,6 +40,14 @@ theorem weak_law_of_large_numbers [IsProbabilityMeasure μ]
     (hident : ∀ i, IdentDistrib (X i) (X 0) μ μ) :
     TendstoInMeasure μ (fun n ω => (∑ i ∈ range n, X i ω) / n) atTop
       (fun _ => μ[X 0]) := by
-  sorry
+  -- Compose the strong law (a.e. convergence of the sample means, Etemadi's
+  -- pairwise-independent version) with the a.e.⇒in-measure bridge on a finite
+  -- measure space. This is exactly the route Mathlib uses internally for the
+  -- Lᵖ law (`strong_law_Lp`).
+  refine tendstoInMeasure_of_tendsto_ae (fun n => ?_)
+    (strong_law_ae_real X hint hindep hident)
+  -- the sample means are a.e.-strongly-measurable: a finite sum of the `X i`
+  -- (each a.e.-strongly-measurable by hypothesis) divided by the constant `n`.
+  · fun_prop
 
 end WeakLaw
